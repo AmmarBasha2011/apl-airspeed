@@ -3,7 +3,7 @@
  "package": "airspeed",
  "version": "1.0.0",
  "title": "مكتبة airspeed للغة APL",
- "description": "مكتبة airspeed للغة APL. كلمات عربية للغة APL تلف حزمة airspeed.",
+ "description": "محرك قوالب بأسماء عربية: توجيهات القوالب وتقييمها وتوليد النص.",
  "entry": "airspeed_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",

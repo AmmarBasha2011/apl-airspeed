@@ -1,20 +1,20 @@
 {
-  "name": "airspeed",
-  "package": "airspeed",
-  "version": "1.0.0",
-  "title": "مكتبة airspeed — مكتبة airspeed للغة APL للغة APL",
-  "description": "مكتبة airspeed للغة APL. كلمات عربية للغة APL تلف حزمة airspeed.",
-  "entry": "airspeed_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "airspeed"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "airspeed"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-airspeed"
+ "name": "airspeed",
+ "package": "airspeed",
+ "version": "1.0.0",
+ "title": "مكتبة airspeed للغة APL",
+ "description": "مكتبة airspeed للغة APL. كلمات عربية للغة APL تلف حزمة airspeed.",
+ "entry": "airspeed_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "airspeed"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "airspeed"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-airspeed"
 }

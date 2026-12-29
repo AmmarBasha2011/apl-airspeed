@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة airspeed للغة APL
 
 مكتبة airspeed للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `airspeed`.
